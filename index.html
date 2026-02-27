@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gráfica de cónicas (Ax²+Bxy+Cy²+Dx+Ey+F=0)</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 16px; }
+    canvas { border: 1px solid #ccc; display: block; margin-top: 12px; }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; }
+    .row > div { display: flex; flex-direction: column; }
+    input { width: 90px; padding: 6px; }
+    button { padding: 8px 12px; cursor: pointer; }
+    .hint { color: #555; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h2>Cónicas: Ax² + Bxy + Cy² + Dx + Ey + F = 0</h2>
+
+  <div class="row" id="controls"></div>
+  <div class="row" style="margin-top:8px;">
+    <button id="drawBtn">Dibujar</button>
+    <button id="resetBtn">Reset vista</button>
+  </div>
+
+  <div class="hint">
+    Consejo: prueba <b>círculo</b> con A=1, B=0, C=1, D=0, E=0, F=-25 (radio 5).<br/>
+    O <b>parábola</b> con A=1, B=0, C=0, D=0, E=-1, F=0 (x² - y = 0).
+  </div>
+
+  <canvas id="plot" width="900" height="600"></canvas>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
